@@ -1,0 +1,66 @@
+:root {
+  --el-color-primary: #1e3a8a; /* Deep Blue */
+  --el-color-success: #10b981;
+  --el-color-warning: #f59e0b;
+  --el-color-danger: #ef4444;
+  --el-bg-color-page: #f3f4f6;
+}
+
+body {
+  font-family: 'Inter', 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--el-bg-color-page);
+}
+
+.el-aside {
+  background-color: #111827 !important; /* Darker sidebar */
+}
+
+.el-menu {
+  border-right: none !important;
+}
+
+.el-menu-item.is-active {
+  background-color: #1f2937 !important;
+  color: #60a5fa !important;
+}
+
+.el-card {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.calendar-view .el-calendar-table td.is-selected {
+  background-color: #eff6ff;
+}
+
+.calendar-view .el-calendar-day {
+  height: 100px;
+}
+
+@media (max-width: 768px) {
+  .calendar-view .el-calendar-day {
+    height: 60px !important;
+    padding: 2px !important;
+  }
+  
+  .el-dialog {
+    width: 90% !important;
+    max-width: 100% !important;
+  }
+  
+  .el-message-box {
+    width: 90% !important;
+    max-width: 100% !important;
+  }
+  
+  /* Adjust font sizes for mobile */
+  html {
+    font-size: 14px;
+  }
+}
