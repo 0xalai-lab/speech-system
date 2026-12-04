@@ -79,7 +79,12 @@
 2.  将以下内容复制并粘贴进去（**已填好您的随机密钥**）：
     ```env
     PORT=3000
+    HOST=127.0.0.1
+    NODE_ENV=production
     SECRET_KEY=your_secret_key_here_change_in_production
+    REFRESH_SECRET_KEY=your_refresh_secret_key_here_change_in_production
+    BACKUP_RETENTION_DAYS=7
+    ALLOWED_ORIGINS=https://your-domain.com
     ```
 3.  保存并退出：按下 `Ctrl + O`，然后 `Enter` 确认保存，最后按下 `Ctrl + X` 退出。
 
